@@ -245,3 +245,15 @@ repos:
   -
     link: 'https://github.com/tomtjes/Radio-Toolkit'
     index: 'https://github.com/tomtjes/Radio-Toolkit/raw/master/index.xml'
+  -
+    link: 'https://github.com/joelyeaton/reaper-refit-reapack'
+    index: 'https://raw.githubusercontent.com/joelyeaton/reaper-refit-reapack/main/index.xml'
+  -
+    link: 'https://github.com/joelyeaton/reaper-trim-tools-reapack'
+    index: 'https://raw.githubusercontent.com/joelyeaton/reaper-trim-tools-reapack/main/index.xml'
+  -
+    link: 'https://github.com/joelyeaton/reaper-time-tracker-reapack'
+    index: 'https://raw.githubusercontent.com/joelyeaton/reaper-time-tracker-reapack/main/index.xml'
+  -
+    link: 'https://github.com/joelyeaton/reaper-flame-reapack'
+    index: 'https://raw.githubusercontent.com/joelyeaton/reaper-flame-reapack/main/index.xml'
